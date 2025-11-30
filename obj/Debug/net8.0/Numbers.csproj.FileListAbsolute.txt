@@ -1,0 +1,14 @@
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\bin\Debug\net8.0\Numbers.exe
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\bin\Debug\net8.0\Numbers.deps.json
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\bin\Debug\net8.0\Numbers.runtimeconfig.json
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\bin\Debug\net8.0\Numbers.dll
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\bin\Debug\net8.0\Numbers.pdb
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\Numbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\Numbers.AssemblyInfoInputs.cache
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\Numbers.AssemblyInfo.cs
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\Numbers.csproj.CoreCompileInputs.cache
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\Numbers.dll
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\refint\Numbers.dll
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\Numbers.pdb
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\Numbers.genruntimeconfig.cache
+C:\Users\Alex\Desktop\COD\C#\Chapter4\Numbers\obj\Debug\net8.0\ref\Numbers.dll
